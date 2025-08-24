@@ -1,0 +1,211 @@
+= AWS Cloud Foundations Course Schedule
+:author: Frazier Smith
+:email: frazier.smith@cpcc.edu
+:revdate: {docdate}
+:revnumber: 1.0
+:organization: Central Piedmont Community College
+:doctype: article
+:encoding: utf-8
+:lang: en
+:sectanchors:
+:sectlinks:
+:source-highlighter: highlight.js
+:icons: font
+:stem: latexmath
+:imagesdir: images
+:stylesdir: css
+:stylesheet: cpcc-style.css
+:linkcss:
+:copycss:
+:experimental:
+:reproducible:
+:nofooter:
+
+// Central Piedmont Brand Colors and Styling
+:cp-gold: #B6A269
+:cp-gray: #636466
+:cp-blue: #007396
+:cp-maroon: #862633
+:cp-purple: #642667
+
+This course is designed for self-paced, asynchronous learning, allowing you to complete materials at your own speed within the assigned weekly guidelines. The total estimated time is 20 hours, spread over 5 weeks from August 25, 2025, to September 29, 2025. Each week includes suggested modules, with a focus on 3-5 hours of work to maintain steady progress. You’ll access resources such as lecture materials, video introductions/demos, digital training (optional), lab exercises, activities, and knowledge checks via the course platform.
+
+
+== General Guidelines
+* Start on or after *August 25, 2025*.  
+* All work must be completed by *September 29, 2025 (11:59 PM in your local time zone)*.  
+* Complete knowledge checks and labs by the end of each assigned week to stay on track. These are graded or required for progress.  
+* Labs and activities are hands-on; allocate extra time if needed for setup or troubleshooting.  
+* If you finish early, review optional digital training or sample exam questions.  
+* The total course assessment (final exam) is due by September 29, 2025.  
+* Support: Use discussion forums for questions; office hours or Q&A sessions may be available asynchronously.  
+
+== Week 1: August 25 – August 31, 2025 
+=== (Foundational Concepts ~3.25 hours)
+
+Focus on getting started with cloud basics and economics.
+
+=== Course Introduction (35 minutes)
+- Course objectives and overview  
+- AWS Certification exam information  
+- AWS documentation  
+- What’s new at AWS  
+
+=== Module 1: Cloud Concepts Overview (60 minutes)
+- Introduction to cloud computing  
+- Advantages of the cloud  
+- Introduction to AWS  
+- Moving to the AWS Cloud  
+- Activity: Sample Exam Question  
+- Knowledge check (due by end of week)  
+
+=== Module 2: Cloud Economics and Billing (100 minutes)
+- Fundamentals of pricing  
+- Total cost of ownership  
+- Activity: Simple Monthly Calculator  
+- Delaware North case study  
+- AWS Organizations  
+- AWS billing and cost management  
+- Billing dashboards  
+- Technical support models  
+- Activity: Support Plan Scavenger Hunt  
+- Activity: Sample Exam Question  
+- Knowledge check (due by end of week)  
+
+
+NOTE: Set up your AWS account if not already done. Review prerequisites (general IT knowledge).
+
+
+== Week 2: September 1 – September 7, 2025 
+=== (Infrastructure and Security ~3 hours)
+Dive into AWS’s global setup and security fundamentals.
+
+=== Module 3: AWS Global Infrastructure Overview (70 minutes)
+- AWS global infrastructure  
+- Demo: AWS global infrastructure  
+- AWS services and service categories  
+- Activity: AWS Management Console Clickthrough  
+- Activity: Sample Exam Question  
+- Knowledge check (due by end of week)  
+
+=== Module 4: Cloud Security (115 minutes)
+- AWS shared responsibility model  
+- Activity: AWS Shared Responsibility Model  
+- AWS IAM  
+- Demo: AWS IAM Console  
+- Securing a new AWS account  
+- Lab: Introduction to AWS IAM  
+- Securing accounts  
+- Securing data  
+- Working to ensure compliance  
+- Activity: Sample Exam Question  
+- Knowledge check (due by end of week)  
+
+NOTE: Practice IAM lab early in the week; it may require account verification.
+
+== Week 3: September 8 – September 14, 2025 
+=== (Networking and Compute ~6 hours)
+Explore networking and core compute services.  
+
+NOTE: This week is heavier due to Module 6’s depth; break it into 2–3 sessions).
+
+=== Module 5: Networking and Content Delivery (130 minutes)
+- Networking basics  
+- Amazon VPC  
+- VPC networking  
+- Activity: Label This diagram  
+- Demo: Amazon VPC Console  
+- VPC security  
+- Activity: Design a VPC  
+- Lab: Build a VPC and Launch a Web Server  
+- Route 53  
+- CloudFront  
+- Activity: Sample Exam Question  
+- Knowledge check (due by end of week)  
+
+=== Module 6: Compute (225 minutes)
+- Compute services overview  
+- Amazon EC2 part 1  
+- Amazon EC2 part 2  
+- Amazon EC2 part 3  
+- Demo: Amazon EC2  
+- Lab: Introduction to Amazon EC2  
+- Activity: Amazon EC2 Versus Managed Services  
+- Demo: Amazon EC2 Part Console  
+- Amazon EC2 cost optimization  
+- Container services  
+- Introduction to AWS Lambda  
+- Activity: AWS Lambda  
+- Introduction to AWS Elastic Beanstalk  
+- Activity: AWS Elastic Beanstalk  
+- Activity: Sample Exam Question  
+- Knowledge check (due by end of week)  
+
+NOTE: Prioritize labs (EC2 and VPC); they build on each other. Use video demos for clarification.
+
+== Week 4: September 15 – September 21, 2025 
+=== (Storage and Databases ~4.3 hours)
+Cover data storage and database options.
+
+=== Module 7: Storage (130 minutes)
+- AWS EBS  
+- Demo: Amazon Elastic Block Store Console  
+- Lab: Working with EBS  
+- AWS S3  
+- Demo: AWS S3 Console  
+- AWS EFS  
+- Demo: AWS EFS Console  
+- AWS S3 Glacier  
+- Demo: AWS S3 Glacier Console  
+- Activity: Storage Technology Selection  
+- Activity: Sample Exam Question  
+- Knowledge check (due by end of week)  
+
+=== Module 8: Databases (130 minutes)
+- Amazon RDS  
+- Demo: Amazon RDS Console  
+- Lab: Build a Database Server  
+- Amazon DynamoDB  
+- Demo: Amazon DynamoDB  
+- Amazon Redshift  
+- Amazon Aurora  
+- Activity: Database case study  
+- Activity: Sample Exam Question  
+- Knowledge check (due by end of week)  
+
+NOTE: Connect storage concepts to previous compute modules. Test databases in the lab.
+
+== Week 5: September 22 – September 29, 2025 
+=== (Architecture, Scaling, and Review ~3.4 hours)
+Wrap up with best practices, scaling, and final assessment.
+
+=== Module 9: Cloud Architecture (115 minutes)
+- AWS Well-Architected Framework design principles  
+- Activity: AWS Well-Architected Framework Design Principles  
+- Operational excellence  
+- Security  
+- Reliability  
+- Performance efficiency  
+- Cost optimization  
+- Reliability & high availability  
+- AWS Trusted Advisor  
+- Activity: Interpret AWS Trusted Advisor Recommendations  
+- Activity: Sample Exam Question  
+- Knowledge check (due by end of week)  
+
+=== Module 10: Automatic Scaling and Monitoring (90 minutes)
+- Elastic Load Balancing  
+- Activity: Elastic Load Balancing  
+- Amazon CloudWatch  
+- Activity: Amazon CloudWatch  
+- Amazon EC2 auto scaling  
+- Lab: Scale & Load Balance your Architecture  
+- Activity: Sample Exam Question  
+- Knowledge check (due by end of week)  
+
+=== Final Activities
+- Complete any remaining knowledge checks or labs  
+- Review all sample exam questions and optional digital training  
+- Take the course assessment (final exam) by *September 29, 2025*  
+
+NOTE: Apply architecture principles to earlier labs. Prepare for AWS Certified Cloud Practitioner exam if pursuing certification.

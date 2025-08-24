@@ -1,0 +1,505 @@
+/*
+ * Central Piedmont Community College AsciiDoc Stylesheet
+ * Based on Central Piedmont Brand Guidelines (October 2024)
+ * 
+ * Colors:
+ * - Central Piedmont Gold: #B6A269 (RGB 168, 162, 121)
+ * - Central Piedmont Gray: #636466 (RGB 99, 100, 102)
+ * - Accent Blue: #007396 (RGB 0, 115, 150)
+ * - Secondary Maroon: #862633 (RGB 134, 38, 51)
+ * - Secondary Purple: #642667 (RGB 100, 38, 103)
+ */
+
+/* CSS Variables for Brand Colors */
+:root {
+  --cp-gold: #B6A269;
+  --cp-gray: #636466;
+  --cp-blue: #007396;
+  --cp-maroon: #862633;
+  --cp-purple: #642667;
+  --cp-white: #ffffff;
+  --cp-black: #000000;
+  --cp-light-gray: #f5f5f5;
+  --cp-dark-gray: #333333;
+}
+
+/* Base Typography - Franklin Gothic URW family */
+body {
+  font-family: "Franklin Gothic URW", "Franklin Gothic", "Arial", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--cp-gray);
+  background-color: var(--cp-white);
+  margin: 0;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Alternative web fonts for digital content */
+@media screen {
+  body {
+    font-family: "Futura PT", "Poppins", "Arial", sans-serif;
+  }
+}
+
+/* Headings - Following brand typography hierarchy */
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Franklin Gothic URW", "Franklin Gothic", "Arial", sans-serif;
+  font-weight: 600;
+  color: var(--cp-gray);
+  margin-top: 2em;
+  margin-bottom: 0.5em;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: var(--cp-gold);
+  border-bottom: 3px solid var(--cp-gold);
+  padding-bottom: 0.3em;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 2em;
+  color: var(--cp-gray);
+  border-bottom: 2px solid var(--cp-blue);
+  padding-bottom: 0.2em;
+}
+
+h3 {
+  font-size: 1.5em;
+  color: var(--cp-gray);
+}
+
+h4 {
+  font-size: 1.25em;
+  color: var(--cp-gray);
+}
+
+h5, h6 {
+  font-size: 1.1em;
+  color: var(--cp-gray);
+}
+
+/* Links */
+a {
+  color: var(--cp-blue);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: var(--cp-maroon);
+  border-bottom-color: var(--cp-maroon);
+}
+
+a:visited {
+  color: var(--cp-purple);
+}
+
+/* Paragraphs */
+p {
+  margin-bottom: 1em;
+  text-align: justify;
+}
+
+/* Lists */
+ul, ol {
+  margin-bottom: 1em;
+  padding-left: 2em;
+}
+
+li {
+  margin-bottom: 0.5em;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5em 0;
+  background-color: var(--cp-white);
+}
+
+.cp-table table {
+  border: 2px solid var(--cp-gold);
+}
+
+th {
+  background-color: var(--cp-gray);
+  color: var(--cp-white);
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 2px solid var(--cp-gold);
+}
+
+td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+  background-color: var(--cp-light-gray);
+}
+
+tr:hover {
+  background-color: #e8e8e8;
+}
+
+/* Code blocks */
+pre, code {
+  font-family: "Courier New", monospace;
+  background-color: var(--cp-light-gray);
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+pre {
+  padding: 1em;
+  overflow-x: auto;
+  margin: 1em 0;
+}
+
+code {
+  padding: 0.2em 0.4em;
+  font-size: 0.9em;
+}
+
+/* Blockquotes */
+blockquote {
+  border-left: 4px solid var(--cp-gold);
+  margin: 1.5em 0;
+  padding: 0.5em 0 0.5em 1em;
+  background-color: var(--cp-light-gray);
+  font-style: italic;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1em auto;
+}
+
+.imageblock {
+  text-align: center;
+  margin: 2em 0;
+}
+
+.title {
+  font-style: italic;
+  color: var(--cp-gray);
+  margin-top: 0.5em;
+  font-size: 0.9em;
+}
+
+/* Central Piedmont Custom Classes */
+
+/* Header section with logo and contact info */
+.cp-header {
+  background-color: var(--cp-white);
+  border: 2px solid var(--cp-gold);
+  padding: 2em;
+  margin-bottom: 2em;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.cp-header img {
+  margin-bottom: 1em;
+}
+
+/* Brand promise styling */
+.cp-brand-promise {
+  background: linear-gradient(135deg, var(--cp-gold), #c9bc7a);
+  color: var(--cp-white);
+  padding: 2em;
+  margin: 2em 0;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1.2em;
+  font-weight: 600;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Key message styling */
+.cp-key-message {
+  background-color: var(--cp-gray);
+  color: var(--cp-white);
+  padding: 1.5em;
+  margin: 2em 0;
+  border-radius: 8px;
+  border-left: 6px solid var(--cp-gold);
+}
+
+.cp-key-message strong {
+  color: var(--cp-gold);
+  font-size: 1.3em;
+}
+
+/* Callout boxes */
+.cp-callout {
+  background-color: var(--cp-blue);
+  color: var(--cp-white);
+  padding: 1.5em;
+  margin: 1.5em 0;
+  border-radius: 8px;
+  border-left: 6px solid var(--cp-gold);
+}
+
+.cp-callout strong {
+  color: var(--cp-gold);
+}
+
+/* Footer styling */
+.cp-footer {
+  background-color: var(--cp-gray);
+  color: var(--cp-white);
+  padding: 2em;
+  margin-top: 3em;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.cp-footer a {
+  color: var(--cp-gold);
+}
+
+.cp-footer a:hover {
+  color: var(--cp-white);
+}
+
+/* Text alignment utilities */
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+/* Table of Contents */
+#toc {
+  background-color: var(--cp-light-gray);
+  border: 2px solid var(--cp-gold);
+  border-radius: 8px;
+  padding: 1.5em;
+  margin: 2em 0;
+  width: 300px;
+  float: left;
+  margin-right: 2em;
+  margin-bottom: 2em;
+}
+
+#toc > ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+#toc ul ul {
+  padding-left: 1em;
+}
+
+#toc li {
+  margin-bottom: 0.3em;
+}
+
+#toc a {
+  color: var(--cp-gray);
+  font-weight: 500;
+}
+
+#toc a:hover {
+  color: var(--cp-blue);
+}
+
+#toctitle {
+  font-weight: 600;
+  color: var(--cp-gray);
+  margin-bottom: 1em;
+  font-size: 1.1em;
+  border-bottom: 2px solid var(--cp-gold);
+  padding-bottom: 0.5em;
+}
+
+/* Sidebar blocks */
+.sidebarblock {
+  background-color: var(--cp-light-gray);
+  border: 1px solid #ddd;
+  border-left: 4px solid var(--cp-blue);
+  padding: 1em;
+  margin: 1.5em 0;
+  border-radius: 4px;
+}
+
+/* Admonition blocks */
+.admonitionblock {
+  margin: 1.5em 0;
+  padding: 1em;
+  border-radius: 8px;
+}
+
+.admonitionblock.note {
+  background-color: #e3f2fd;
+  border-left: 6px solid var(--cp-blue);
+}
+
+.admonitionblock.tip {
+  background-color: #f1f8e9;
+  border-left: 6px solid #4caf50;
+}
+
+.admonitionblock.important {
+  background-color: #fff3e0;
+  border-left: 6px solid var(--cp-gold);
+}
+
+.admonitionblock.caution {
+  background-color: #fff8e1;
+  border-left: 6px solid #ff9800;
+}
+
+.admonitionblock.warning {
+  background-color: #ffebee;
+  border-left: 6px solid var(--cp-maroon);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+    font-size: 14px;
+  }
+  
+  #toc {
+    float: none;
+    width: 100%;
+    margin-right: 0;
+  }
+  
+  h1 {
+    font-size: 2em;
+  }
+  
+  h2 {
+    font-size: 1.5em;
+  }
+  
+  .cp-header,
+  .cp-brand-promise,
+  .cp-key-message,
+  .cp-callout,
+  .cp-footer {
+    padding: 1em;
+  }
+  
+  table {
+    font-size: 0.9em;
+  }
+  
+  th, td {
+    padding: 8px;
+  }
+}
+
+/* Print styles */
+@media print {
+  body {
+    font-size: 12pt;
+    line-height: 1.4;
+    color: black;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    color: black;
+    page-break-after: avoid;
+  }
+  
+  .cp-brand-promise,
+  .cp-key-message,
+  .cp-callout {
+    background-color: #f0f0f0 !important;
+    color: black !important;
+    border: 1px solid #ccc;
+  }
+  
+  .cp-header,
+  .cp-footer {
+    background-color: #f5f5f5 !important;
+    color: black !important;
+    border: 1px solid #ccc;
+  }
+  
+  a {
+    color: black;
+    text-decoration: underline;
+  }
+  
+  #toc {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+  }
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  :root {
+    --cp-gold: #8B7355;
+    --cp-gray: #2C2C2C;
+    --cp-blue: #005577;
+  }
+  
+  body {
+    background-color: white;
+    color: black;
+  }
+  
+  a {
+    text-decoration: underline;
+  }
+}
+
+/* Focus indicators for accessibility */
+a:focus,
+button:focus,
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 3px solid var(--cp-gold);
+  outline-offset: 2px;
+}
+
+/* Skip link for screen readers */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 6px;
+  background: var(--cp-gray);
+  color: var(--cp-white);
+  padding: 8px;
+  text-decoration: none;
+  border-radius: 4px;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  top: 6px;
+}

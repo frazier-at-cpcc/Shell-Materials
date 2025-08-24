@@ -1,0 +1,225 @@
+= Document Title
+:author: Author Name
+:email: author@cpcc.edu
+:revdate: {docdate}
+:revnumber: 1.0
+:organization: Central Piedmont Community College
+:doctype: article
+:encoding: utf-8
+:lang: en
+:toc: left
+:toclevels: 3
+:sectanchors:
+:sectlinks:
+:sectnums:
+:source-highlighter: highlight.js
+:icons: font
+:stem: latexmath
+:imagesdir: images
+:stylesdir: css
+:stylesheet: cpcc-style.css
+:linkcss:
+:copycss:
+:experimental:
+:reproducible:
+:nofooter:
+
+// Central Piedmont Brand Colors and Styling
+:cp-gold: #B6A269
+:cp-gray: #636466
+:cp-blue: #007396
+:cp-maroon: #862633
+:cp-purple: #642667
+
+// Document metadata for branding
+:cp-logo: images/cpcc-logo.png
+:cp-website: https://www.cpcc.edu
+:cp-phone: 704-330-2722
+
+[.cp-header]
+****
+image::{cp-logo}[Central Piedmont Community College Logo,200,align=center]
+
+[.text-center]
+*Central Piedmont Community College* +
+P.O. Box 35009 +
+Charlotte, NC 28235-5009 +
+{cp-website} | {cp-phone}
+****
+
+== Introduction
+
+This is a template document following Central Piedmont Community College brand guidelines. The template incorporates the official colors, typography, and styling requirements as specified in the brand guidelines.
+
+=== Brand Promise
+
+[.cp-brand-promise]
+****
+Real-world, affordable, hands-on education that will transform you, change your life, and impact our community.
+****
+
+=== Key Message
+
+[.cp-key-message]
+****
+*Powering a stronger future.*
+
+What it means:
+
+* For Central Piedmont - be the change agent
+* For students - maximize your potential  
+* For community - drive progress together
+****
+
+== Document Structure
+
+This template provides a structured approach to creating documents that align with Central Piedmont's brand identity.
+
+=== Typography Guidelines
+
+The template uses approved fonts and follows the typography hierarchy:
+
+* *Headlines*: Franklin Gothic URW (or Franklin Gothic as alternative)
+* *Body Text*: Franklin Gothic URW Book
+* *Emphasis*: Franklin Gothic URW Medium
+* *Web Content*: Futura PT or Poppins (alternative)
+
+=== Color Usage
+
+The template incorporates Central Piedmont's official color palette:
+
+[cols="1,2,2,2"]
+|===
+|Color |Usage |Hex Code |RGB Values
+
+|Central Piedmont Gold
+|Primary brand color, accents
+|#B6A269
+|168, 162, 121
+
+|Central Piedmont Gray  
+|Primary text, backgrounds
+|#636466
+|99, 100, 102
+
+|Accent Blue
+|Links, buttons, highlights
+|#007396
+|0, 115, 150
+
+|Secondary Maroon
+|Callouts, emphasis (sparingly)
+|#862633
+|134, 38, 51
+
+|Secondary Purple
+|Callouts, emphasis (sparingly)
+|#642667
+|100, 38, 103
+|===
+
+== Content Sections
+
+=== Standard Content Block
+
+This is a standard paragraph that demonstrates the default text formatting. The text should be clear, readable, and follow the brand guidelines for professional communication.
+
+[.cp-callout]
+****
+*Important Information*
+
+This is a callout box that can be used to highlight important information, announcements, or key points that need special attention.
+****
+
+=== Lists and Formatting
+
+Unordered lists:
+
+* First item
+* Second item
+** Sub-item A
+** Sub-item B
+* Third item
+
+Ordered lists:
+
+. First step
+. Second step
+.. Sub-step 2.1
+.. Sub-step 2.2
+. Third step
+
+=== Tables
+
+[.cp-table]
+.Sample Data Table
+|===
+|Program |Duration |Cost |Outcome
+
+|Associate Degree
+|2 years
+|~$6,000
+|Transfer to 4-year university
+
+|Certificate Program
+|6-18 months
+|~$3,000
+|Direct employment pathway
+
+|Continuing Education
+|Varies
+|Varies
+|Professional development
+|===
+
+=== Code and Technical Content
+
+When including code or technical content:
+
+[source,bash]
+----
+# Example command
+echo "Hello, Central Piedmont!"
+----
+
+=== Images and Media
+
+Images should be placed in the `images/` directory and referenced appropriately:
+
+.Sample Image Caption
+image::sample-image.jpg[Sample Image,400,align=center]
+
+== Contact Information
+
+[.cp-footer]
+****
+[.text-center]
+*Central Piedmont Community College* +
+Communications, Marketing, and Public Relations +
+P.O. Box 35009, Charlotte, NC 28235-5009 +
+Phone: 704-330-6650 | Web: {cp-website}
+
+_Powering a stronger future._
+****
+
+== Document Notes
+
+=== Usage Instructions
+
+1. Replace the document title and author information at the top
+2. Customize the content sections as needed
+3. Ensure all images are placed in the `images/` directory
+4. Use the provided CSS classes for consistent styling
+5. Follow the brand guidelines for color usage and typography
+
+=== Brand Compliance
+
+This template follows the Central Piedmont Brand Guidelines (October 2024) including:
+
+* Official color palette usage
+* Typography specifications
+* Logo placement guidelines
+* Messaging framework alignment
+* Professional presentation standards
+
+For questions about brand compliance, contact Communications, Marketing, and Public Relations at 704-330-6650.

@@ -1,0 +1,237 @@
+= Sample Course Schedule
+Dr. Jane Smith <jane.smith@cpcc.edu>
+:revdate: 2024-08-24
+:revnumber: 1.0
+:organization: Central Piedmont Community College
+:doctype: article
+:encoding: utf-8
+:lang: en
+:toc: left
+:toclevels: 3
+:sectanchors:
+:sectlinks:
+:sectnums:
+:source-highlighter: highlight.js
+:icons: font
+:stem: latexmath
+:imagesdir: images
+:stylesdir: css
+:stylesheet: cpcc-style.css
+:linkcss:
+:copycss:
+:experimental:
+:reproducible:
+:nofooter:
+
+// Central Piedmont Brand Colors and Styling
+:cp-gold: #B6A269
+:cp-gray: #636466
+:cp-blue: #007396
+:cp-maroon: #862633
+:cp-purple: #642667
+
+// Document metadata for branding
+:cp-logo: images/cpcc-logo.png
+:cp-website: https://www.cpcc.edu
+:cp-phone: 704-330-2722
+
+[.cp-header]
+****
+image::{cp-logo}[Central Piedmont Community College Logo,200,align=center]
+
+[.text-center]
+*Central Piedmont Community College* +
+P.O. Box 35009 +
+Charlotte, NC 28235-5009 +
+{cp-website} | {cp-phone}
+****
+
+== Course Overview
+
+This sample document demonstrates the Central Piedmont Community College AsciiDoc template in action. It showcases the proper formatting, styling, and brand compliance features.
+
+=== Brand Promise
+
+[.cp-brand-promise]
+****
+Real-world, affordable, hands-on education that will transform you, change your life, and impact our community.
+****
+
+=== Key Message
+
+[.cp-key-message]
+****
+*Powering a stronger future.*
+
+What it means:
+
+* For Central Piedmont - be the change agent
+* For students - maximize your potential  
+* For community - drive progress together
+****
+
+== Course Schedule
+
+=== Fall 2024 Semester
+
+[.cp-table]
+.Course Schedule - Fall 2024
+|===
+|Course Code |Course Title |Credits |Days |Time |Instructor
+
+|CSC 134
+|C++ Programming
+|4
+|MW
+|9:00 AM - 10:50 AM
+|Dr. Smith
+
+|CSC 151
+|JAVA Programming
+|4
+|TTh
+|11:00 AM - 12:50 PM
+|Prof. Johnson
+
+|MAT 171
+|Precalculus Algebra
+|4
+|MWF
+|1:00 PM - 2:15 PM
+|Dr. Williams
+
+|ENG 111
+|Writing and Inquiry
+|3
+|TTh
+|2:00 PM - 3:15 PM
+|Prof. Davis
+
+|HIS 131
+|American History I
+|3
+|MW
+|3:30 PM - 4:45 PM
+|Dr. Brown
+|===
+
+=== Important Dates
+
+[.cp-callout]
+****
+*Fall 2024 Key Dates*
+
+* *August 26*: Classes Begin
+* *September 2*: Labor Day Holiday (No Classes)
+* *October 14-15*: Fall Break
+* *November 25-29*: Thanksgiving Break
+* *December 13*: Last Day of Classes
+* *December 16-20*: Final Exams
+****
+
+== Course Policies
+
+=== Attendance Policy
+
+Regular attendance is essential for academic success. Students are expected to attend all scheduled class sessions. Excessive absences may result in withdrawal from the course.
+
+=== Academic Integrity
+
+Central Piedmont Community College is committed to academic integrity. All work submitted must be original and properly cited. Plagiarism and cheating will not be tolerated.
+
+=== Technology Requirements
+
+Students will need access to:
+
+* A reliable computer with internet connection
+* Microsoft Office or equivalent software
+* Course-specific software as outlined in individual syllabi
+
+=== Support Services
+
+Central Piedmont offers comprehensive support services:
+
+* Academic Advising
+* Tutoring Services
+* Library Resources
+* Disability Services
+* Career Services
+
+== Contact Information
+
+=== Faculty Office Hours
+
+[cols="2,2,2,2"]
+|===
+|Instructor |Office |Phone |Email
+
+|Dr. Smith
+|Central 315
+|704-330-1234
+|jane.smith@cpcc.edu
+
+|Prof. Johnson
+|Central 318
+|704-330-1235
+|mike.johnson@cpcc.edu
+
+|Dr. Williams
+|Central 220
+|704-330-1236
+|sarah.williams@cpcc.edu
+
+|Prof. Davis
+|Central 225
+|704-330-1237
+|robert.davis@cpcc.edu
+|===
+
+=== Department Information
+
+For additional information about our programs:
+
+* *Computer Science Department*: 704-330-6789
+* *Mathematics Department*: 704-330-6790
+* *English Department*: 704-330-6791
+* *History Department*: 704-330-6792
+
+== Resources
+
+=== Online Learning Platform
+
+All courses utilize the college's learning management system. Students can access:
+
+* Course materials and assignments
+* Grades and feedback
+* Discussion forums
+* Virtual office hours
+
+=== Library Services
+
+The Central Piedmont Library provides:
+
+* Research assistance
+* Online databases
+* Study spaces
+* Computer access
+* Printing services
+
+=== Student Success Center
+
+Located in the Student Services Building, the Success Center offers:
+
+* Academic coaching
+* Study skills workshops
+* Time management training
+* Test-taking strategies
+
+[.cp-footer]
+****
+[.text-center]
+*Central Piedmont Community College* +
+Communications, Marketing, and Public Relations +
+P.O. Box 35009, Charlotte, NC 28235-5009 +
+Phone: 704-330-6650 | Web: {cp-website}
+
+_Powering a stronger future._
+****
